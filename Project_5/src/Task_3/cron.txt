@@ -1,0 +1,1 @@
+0 0 * * * /usr/sbin/logwatch --output mail --mailto sulemanovgadji@gmail.com --format html --detail high --range yesterday --service all
