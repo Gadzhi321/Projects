@@ -1,0 +1,2 @@
+Команда для поиска в FOFA:app="NGINX" && country="RU" && header="Server: nginx/1.13.0" && header="Accept-Ranges"
+ip = 185.143.221.208
